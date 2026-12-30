@@ -1,0 +1,35 @@
+:root {
+  --color-deep-navy: #0a1929;
+  --color-mint-green: #64ffda;
+  --color-neutral-bg: #f8f9fa;
+  --color-white: #ffffff;
+}
+
+body {
+  background-color: var(--color-neutral-bg);
+  color: var(--color-deep-navy);
+  font-family: sans-serif;
+  margin: 0;
+}
+
+.nav {
+  background-color: var(--color-deep-navy);
+  color: var(--color-white);
+  padding: 1rem;
+}
+
+.card {
+  background-color: var(--color-white);
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin: 1rem;
+}
+
+button {
+  background-color: var(--color-mint-green);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
